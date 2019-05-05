@@ -1,0 +1,12 @@
+Welcome to the 2048 wiki!
+
+Este proyecto consta de la realización del juego 2048, con la diferencia de que en esta versión será posible jugarlo en las bases decimal, octal, binario y hexadecimal. Instituto Tecnológico de Costa Rica.
+A continuación se detallan los propósitos de cada función del código
+
+El juego requiere que el usuario se registre con un nombre de su elección y posteriormente su puntaje obtenido, por lo tanto, es necesario crear un archivo donde se guarden todos los nombres de usuario ingresados junto con sus respectivas puntuaciones. Para esto las funciones iniciarArchivo(), cargar(), escribirLogin(), leaderboard() y escribirPunt()  las cuales crean, cargan y editan el archivo donde serán guardados los usernames.
+Una vez que se haya registrado el usuario, este deberá elegir la base numérica con la que desea jugar, la función encargada de esto es bases(), la cual recibe el input del usuario e imprime una matríz de 4x4 ccon los números de la base numérica elegida por el usuario.
+Después de que el usuario se registra y elige la base numérica es hora de jugar, la función armar() imprime la matriz de 4x4 con la que se va a jugar, si el usuario seleccionó una base que no fuera decimal, es necesario llamar a la función conv() para realizar la conversión de decimal a la base seleccionada y posteriormente armar la matríz con armar().
+El juego se basa en en las sumas de los números iguales en la dirección ingresada por el usuario, para esto  se usan las teclas de dirección del teclado. Las funciones trasArr(), trasAb(), trasIz() y trasDer() son capaces de mover la  matriz hacia su respectiva dirección, estas funciones son llamadas cada vez que el usuario presiona una  tecla de dirección. Una vez hechos los movimientos, es hora de realizar las sumas de los números iguales, para esto es necesario llamar a las funciones arriba(), abajo(), izquierda() y derecha() si la base seleccionada es diferente  a decimal, de nuevo es necesario llamar  al convertidor de bases conv() antes de realizar las sumas.
+Este ciclo de funciones se repite hasta que el usuario llegue a 2048 o hasta que no sea posible realizar movimientos
+en la matriz, cuando alguno de los dos casos suceda la función puntuacion() realiza un recorrido por toda la matriz para obtener el número más alto que el usuario pudo formar, esta puntuación es agregada al leaderboard mediante leadFinal() la cual también imprime el leaderboard resultante.
+Cuando se alcanza este punto, el juego llega a su fin.
