@@ -1,0 +1,3 @@
+El código  de este juego consta de 650 líneas aproximadamente y en ciertas ocaciones, el convertidor de bases presenta  un error de recursión, al ser de tanta cantidad  de líneas, se dificulta el proceso de debugging, a fecha de subida del archivo, no fue posible solucionar este problema.
+No se logró que el puntaje se agregara al archivo .txt con su respectivo usuario, solo se logró mostrarlo en el leaderboard.
+en sistemas como el binario, cuando se necesitan representar números grandes, la matriz pierde su proporcionalidad.
