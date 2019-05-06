@@ -2,3 +2,4 @@ El código  de este juego consta de 650 líneas aproximadamente y en ciertas oca
 No se logró que el puntaje se agregara al archivo .txt con su respectivo usuario, solo se logró mostrarlo en el leaderboard.
 En sistemas como el binario, cuando se necesitan representar números grandes, la matriz pierde su proporcionalidad.
 Para poder conectar el teclado con la programación, se utilizó la librería Tkinter, creando una ventana donde se puedan captar las pulsaciones del teclado, sin esta ventana no es posible jugar al 2048.
+Al comienzo de la creación del código, era necesario crear la parte gráfica utilizando alguna librería, en este caso se decidió usar la librería de TKinter. En esto se notaron varios errores, uno de ellos fue que el botón que lleva desde el menú de escogencia de bases hacia la matriz no funcionaba, por lo tanto, no se pudo avanzar en la programación de la parte gráfica del juego.
